@@ -9,14 +9,16 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <div class="brand">
+      <a href="#" class="brand" aria-label="Elyvagus Studio Ana Sayfa">
+        <img src="logo-icon.webp" alt="Elyvagus Studio Amblemi" class="brand-icon" />
         <span class="brand-name">Elyvagus Studio</span>
-      </div>
+      </a>
+
       <nav class="nav-links">
         <a href="#oyunlarimiz">Oyunlarımız</a>
         <a href="#hakkimizda">Hakkımızda</a>
         <a href="#gunluk">Günlük</a>
-        <a href="#iletisim">İletişim</a>
+        <a href="#iletisim" class="nav-cta">İletişim</a>
       </nav>
     </div>
   </header>
@@ -24,16 +26,39 @@
   <main>
     <!-- 1. Ana Sayfa -->
     <section class="hero">
-      <div class="container">
-        <p class="tag">BAĞIMSIZ MİNİ OYUN STÜDYOSU</p>
-        <h1>Küçük, hızlı ve tekrar oynanabilir oyunlar üretiyoruz.</h1>
-        <p class="hero-desc">
-          Elyvagus Studio olarak tarayıcı ve mobil odaklı sade, akıcı mini oyunlar geliştiriyor;
-          her projeyi adım adım test ederek yayınlıyoruz.
-        </p>
-        <div class="hero-actions">
-          <a href="#oyunlarimiz" class="btn btn-primary">Oyunları Gör</a>
-          <a href="#iletisim" class="btn btn-secondary">İletişime Geç</a>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">BAĞIMSIZ MİNİ OYUN STÜDYOSU</span>
+          <h1>Küçük fikirlere odaklanan, akıcı ve tekrar oynanabilir oyunlar.</h1>
+          <p class="hero-desc">
+            Elyvagus Studio olarak tarayıcı ve mobil odaklı, hızlı başlayan ve keyif veren
+            mini oyunlar geliştiriyoruz. Her sürümü adım adım test edip oyuncuların geri
+            bildirimleriyle büyütüyoruz.
+          </p>
+          <div class="hero-actions">
+            <a href="#oyunlarimiz" class="btn btn-primary">Oyunları İncele</a>
+            <a href="#gunluk" class="btn btn-ghost">Geliştirme Günlüğü</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-pill">
+              <strong>Odak</strong>
+              <span>Mini &amp; Arcade Oyunlar</span>
+            </div>
+            <div class="stat-pill">
+              <strong>İlk Sürüm</strong>
+              <span>Tarayıcı &amp; Test Aşaması</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <img src="logo-banner.webp" alt="Elyvagus Studio Logosu" class="showcase-banner" />
+            <div class="showcase-caption">
+              <span class="dot"></span>
+              <span>Elyvagus Studio — Kuruluş &amp; İlk Oyun Hazırlığı</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -41,14 +66,34 @@
     <!-- 2. Oyunlarımız -->
     <section id="oyunlarimiz" class="section">
       <div class="container">
-        <h2>Oyunlarımız</h2>
-        <div class="card-grid">
-          <article class="card">
-            <span class="badge">Yapım Aşamasında</span>
-            <h3>İlk Mini Oyunumuz</h3>
+        <div class="section-head">
+          <span class="section-tag">OYUNLARIMIZ</span>
+          <h2>Projeler ve Yayındaki Oyunlar</h2>
+          <p>İlk oyunumuzu sade, anlaşılır ve hızlı test edilebilir bir yapıda kurguluyoruz.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card featured-card">
+            <div class="card-top">
+              <span class="badge badge-active">Geliştirme Aşamasında</span>
+              <span class="platform-tag">Web / Mini Oyun</span>
+            </div>
+            <h3>İlk Mini Oyunumuz (v0.1 Prototip)</h3>
             <p>
-              Kısa turlu, tek mekanikli ve tarayıcıda hızlı açılan ilk mini oyunumuzun temel
-              mekanikleri üzerinde çalışıyoruz.
+              Kısa turlu, tek odak noktasına sahip ve tarayıcıda anında açılabilecek ilk mini
+              oyunumuzun temel oynanış döngüsü üzerinde çalışıyoruz.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="badge badge-planned">Planlanan</span>
+              <span class="platform-tag">Gelecek Adım</span>
+            </div>
+            <h3>İkinci Mini Konsept</h3>
+            <p>
+              İlk oyundaki test ve oyuncu geri bildirimlerinden çıkan derslerle daha akıcı ve
+              çeşitli yeni mini oyun fikirlerini değerlendireceğiz.
             </p>
           </article>
         </div>
@@ -56,49 +101,100 @@
     </section>
 
     <!-- 3. Hakkımızda -->
-    <section id="hakkimizda" class="section section-alt">
-      <div class="container">
-        <h2>Hakkımızda</h2>
-        <p>
-          Elyvagus Studio, büyük ve karmaşık projeler yerine tamamlanmış, keyifli ve düzenli
-          güncellenen küçük oyunlar üretme hedefiyle kuruldu. Her sürümü test ederek ilerleyip
-          oyuncu geri bildirimleriyle gelişiyoruz.
-        </p>
+    <section id="hakkimizda" class="section section-surface">
+      <div class="container about-box">
+        <div>
+          <span class="section-tag">HAKKIMIZDA</span>
+          <h2>Küçük ekip, net hedef, bitmiş oyunlar.</h2>
+        </div>
+        <div class="about-text">
+          <p>
+            Elyvagus Studio; devasa ve yıllar süren projeler yerine oynanabilir, keyifli ve
+            düzenli geliştirilen küçük oyunlar ortaya çıkarmak için kuruldu.
+          </p>
+          <p>
+            Her adımı küçük parçalar halinde inşa ediyor, erken aşamada test ediyor ve hem
+            tarayıcı oyuncularına hem de ileride mobil platformlara uygun sağlam bir temel
+            oluşturuyoruz.
+          </p>
+        </div>
       </div>
     </section>
 
     <!-- 4. Geliştirme Günlüğü -->
     <section id="gunluk" class="section">
       <div class="container">
-        <h2>Geliştirme Günlüğü</h2>
-        <ul class="log-list">
-          <li>
-            <strong>Kuruluş Adımı:</strong> Elyvagus Studio GitHub Organization yapısı ve depo
-            düzeni oluşturuldu.
-          </li>
-          <li>
-            <strong>Web Sitesi v0.1:</strong> Stüdyo tanıtım sayfasının ilk sürümü yayına
-            hazırlanıyor.
-          </li>
-        </ul>
+        <div class="section-head">
+          <span class="section-tag">GELİŞTİRME GÜNLÜĞÜ</span>
+          <h2>İlerleme Kayıtları</h2>
+          <p>Stüdyo kurulumu ve oyun geliştirme sürecindeki önemli adımlar.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-step">Adım 01</span>
+            <div>
+              <h3>Marka Kimliği ve GitHub Altyapısı</h3>
+              <p>
+                Elyvagus Studio adı ve görsel kimliği oluşturuldu; GitHub Organization ve proje
+                depoları kuruldu.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-step">Adım 02</span>
+            <div>
+              <h3>Stüdyo Web Sitesi Yayını</h3>
+              <p>
+                Stüdyonun vitrini ve iletişim noktası olacak ilk web sitesi GitHub Pages için
+                hazırlandı.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-step">Adım 03</span>
+            <div>
+              <h3>İlk Mini Oyunun Temel Mekanikleri</h3>
+              <p>
+                Sıradaki aşamada oynanabilir ilk prototipi kurup hareket, skor ve yeniden başlama
+                döngüsünü test edeceğiz.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- 5. İletişim -->
-    <section id="iletisim" class="section section-alt">
-      <div class="container">
-        <h2>İletişim</h2>
-        <p>İş birliği, öneri veya geri bildirimler için stüdyo e-posta adresimizden ulaşabilirsin:</p>
-        <p class="contact-box">
-          <strong>E-posta:</strong> <span id="studio-email">elyvagus.studio@gmail.com</span>
-        </p>
+    <section id="iletisim" class="section section-surface">
+      <div class="container contact-card">
+        <div>
+          <span class="section-tag">İLETİŞİM</span>
+          <h2>Bizimle İletişime Geçin</h2>
+          <p>
+            Oyun önerileri, test geri bildirimleri veya iş birliği talepleri için stüdyo
+            e-posta adresimiz üzerinden ulaşabilirsin.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:elyvagus.studio@gmail.com" class="btn btn-primary">
+            E-posta Gönder
+          </a>
+          <span class="email-chip">elyvagus.studio@gmail.com</span>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© 2026 Elyvagus Studio. Tüm hakları saklıdır.</p>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo-icon.webp" alt="" class="footer-icon" />
+        <span>© 2026 Elyvagus Studio</span>
+      </div>
+      <p>Bağımsız Mini Oyun Stüdyosu</p>
     </div>
   </footer>
 </body>
